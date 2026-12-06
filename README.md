@@ -25,7 +25,3 @@
 </div>
 
 
-
-
-<p align="center">💬 "Clean, secure, and intelligent code — the backend is the brain of the future." 🧠</p>
-
