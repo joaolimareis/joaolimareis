@@ -4,7 +4,6 @@
   <p align="center" style="margin: 0;">
     <img src="https://img.shields.io/badge/João%20Victor-800020?style=for-the-badge&logo=person&logoColor=white" alt="João Victor Reis De Lima" />
     <img src="https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-    <img src="https://img.shields.io/badge/Backend%20Secure%20Developer-0A66C2?style=for-the-badge&logo=shield&logoColor=white" alt="Backend Secure Developer" />
   </p>
 
   <div align="center" style="margin-top: 10px;">
